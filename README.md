@@ -20,7 +20,7 @@ Transparent, reproducible churn analysis with two baseline classifiers (Logistic
 |---|---|
 | Dataset (Kaggle) | https://www.kaggle.com/datasets/blastchar/telco-customer-churn |
 | Notebook (Kaggle) | https://www.kaggle.com/code/aymankhan024/ids-ccp |
-| Demo video (3-5 min) | [PASTE VIDEO LINK] |
+| Demo video (3-5 min) | https://youtu.be/Td453Z0mnJk?si=rV8toRcYp5D48kjr |
 | Report | as PDF |
 
 ## Dataset
